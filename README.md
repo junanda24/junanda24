@@ -80,6 +80,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-11-26 | **IMUNISASIKU! — Jadwal Imunisasi Anak** | Pelacak jadwal imunisasi anak IDAI 2024: satu tanggal lahir jadi peta 41 vaksin 0–18 tahun, status Sudah/Segera/Terlewat, cincin progres imunisasi dasar lengkap, influenza tahunan, kartu imunisasi siap cetak — semua tersimpan lokal di HP. | [Repo](https://github.com/junanda24/daily-imunisasiku) |
 | 2026-11-27 | **WARTEG! — Juragan Warteg** | Game time-management jadi juragan warteg: layani 5 tipe pelanggan (kuli sampai sopir angkot) dengan menu & harga warteg asli 2026, kejar target omzet 3 hari, beli upgrade kipas/kursi/etalase — pelanggan kabur, hati berkurang. | [Repo](https://github.com/junanda24/daily-warteg) |
 | 2026-11-28 | **TILANG! — Cek Denda, Pasal & Cara Urus Tilang** | Kena tilang berapa? Pilih pelanggaran dari 25 pasal UU No. 22 Tahun 2009 — total denda maksimal + kurungan tampil di blangko surat tilang, plus kuis jebakan "Tilang atau Bukan?" dan panduan urus tilang (slip biru/merah, ETLE). | [Repo](https://github.com/junanda24/daily-tilang) |
+| 2026-11-29 | **pajak-kendaraan** | Library hitung pajak kendaraan bermotor Indonesia yang benar menurut UU 1/2022: PKB progresif 7 provinsi, opsen 66%, SWDKLLJ, denda telat 1%/bulan, BBNKB (bekas Rp0), biaya 5 tahunan & balik nama — plus CLI. Zero dependency. | [Repo](https://github.com/junanda24/daily-pajak-kendaraan) |
 
 ## Semua repo publik
 
