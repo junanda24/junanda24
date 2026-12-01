@@ -83,6 +83,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-11-29 | **pajak-kendaraan** | Library hitung pajak kendaraan bermotor Indonesia yang benar menurut UU 1/2022: PKB progresif 7 provinsi, opsen 66%, SWDKLLJ, denda telat 1%/bulan, BBNKB (bekas Rp0), biaya 5 tahunan & balik nama — plus CLI. Zero dependency. | [Repo](https://github.com/junanda24/daily-pajak-kendaraan) |
 | 2026-11-30 | **ANGKOT! — Juragan Angkot** | Game arcade pixel-art: jadi sopir angkot — penumpang cuma mau naik kalau kamu pelan (≤35%) di lajur kanan, teriak "Kiri bang!" buat nurunin, kejar setoran tiap shift, jangan nabrak, jangan kehabisan bensin. Ada tombol TELOLET! | [Repo](https://github.com/junanda24/daily-angkot) |
 | 2026-12-01 | **CEK KHODAM! — Siapa Pendamping Gaibmu?** | Tren cek khodam viral jadi app beneran: hasil deterministik dari nama + tanggal lahir, 64 khodam (Macan Putih sampai Tuyul Trader Saham) di Khodamdex, mode Duel adu khodam dua nama, kartu share PNG, riwayat, dan Khodam Hari Ini. 100% hiburan. | [Repo](https://github.com/junanda24/daily-cek-khodam) |
+| 2026-12-02 | **TAMBAL BAN! — Juragan Tambal Ban** | Game arcade pixel-art: jadi tukang tambal ban pinggir jalan — cari bocor di bak air, tempel karet pas jarum di zona hijau, pompa angin jangan sampai meletus; 5 pelanggan per shift, toko upgrade, 3 hati reputasi. | [Repo](https://github.com/junanda24/daily-tambal-ban) |
 
 ## Semua repo publik
 
