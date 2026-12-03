@@ -85,6 +85,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-01 | **CEK KHODAM! — Siapa Pendamping Gaibmu?** | Tren cek khodam viral jadi app beneran: hasil deterministik dari nama + tanggal lahir, 64 khodam (Macan Putih sampai Tuyul Trader Saham) di Khodamdex, mode Duel adu khodam dua nama, kartu share PNG, riwayat, dan Khodam Hari Ini. 100% hiburan. | [Repo](https://github.com/junanda24/daily-cek-khodam) |
 | 2026-12-02 | **TAMBAL BAN! — Juragan Tambal Ban** | Game arcade pixel-art: jadi tukang tambal ban pinggir jalan — cari bocor di bak air, tempel karet pas jarum di zona hijau, pompa angin jangan sampai meletus; 5 pelanggan per shift, toko upgrade, 3 hati reputasi. | [Repo](https://github.com/junanda24/daily-tambal-ban) |
 | 2026-12-03 | **KOS vs KPR! — Ngekos vs KPR: Mana yang Bikin Kamu Lebih Kaya?** | Debat abadi anak muda dijawab pakai angka sendiri: simulator adu kekayaan bersih 30 tahun antara tetap ngekos vs ambil KPR — bunga berjenjang ala bank, grafik perlombaan dua tim, tahun balik, chip what-if, preset 6 kota, simpan skenario, dan bagikan lewat kode. | [Repo](https://github.com/junanda24/daily-kos-vs-kpr) |
+| 2026-12-04 | **FOTOKOPI! — Juragan Fotokopi** | Jadi juragan toko fotokopi depan kampus: layani mahasiswa skripsi sampai ibu-ibu fotokopi KTP, operasikan 3 mesin, jaga stok kertas & toner, hadapi mesin macet dan mati lampu — 7 hari menuju gelar Raja Print Kampus. | [Repo](https://github.com/junanda24/daily-fotokopi) |
 
 ## Semua repo publik
 
