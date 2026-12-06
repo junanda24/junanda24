@@ -88,6 +88,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-04 | **FOTOKOPI! — Juragan Fotokopi** | Jadi juragan toko fotokopi depan kampus: layani mahasiswa skripsi sampai ibu-ibu fotokopi KTP, operasikan 3 mesin, jaga stok kertas & toner, hadapi mesin macet dan mati lampu — 7 hari menuju gelar Raja Print Kampus. | [Repo](https://github.com/junanda24/daily-fotokopi) |
 | 2026-12-05 | **id-plat — Parser & Info Plat Nomor Indonesia** | Library npm zero-dependency: bedah plat nomor sampai provinsi dan kota/kabupaten (detail kota dari huruf seri untuk B, F, D, AB), cek ganjil-genap Jakarta sesuai Pergub DKI 88/2019, deteksi plat cantik, plus CLI `id-plat` — data 58 kode wilayah, semua offline. | [Repo](https://github.com/junanda24/daily-id-plat) |
 | 2026-12-06 | **CEK JODOH! — Primbon Jodoh Jawa** | Hitung kecocokan jodoh dari weton dua orang pakai rumus primbon asli (jangkar 17 Agustus 1945 = Legi, neptu, metode bagi-8 Betaljemur Adammakna) — langkah hitung dibuka transparan, lengkap dengan watak, skor, 5 hari baik menikah, ensiklopedia 8 kategori, riwayat pasangan, dan hasil siap kirim WA. | [Repo](https://github.com/junanda24/daily-cek-jodoh) |
+| 2026-12-07 | **MUDIK! — Balik Kampung** | Game nyetir pulang kampung lewat Tol Trans Jawa beneran: 4 tujuan (Bandung 150 km – Surabaya 800 km) dengan tarif tol & rest area KM asli per rute, 3 mobil beda karakter, bensin, amplop THR, hujan, macet, contraflow, dan gelar pemudik saat sampai. | [Repo](https://github.com/junanda24/daily-mudik) |
 
 ## Semua repo publik
 
