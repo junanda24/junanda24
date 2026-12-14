@@ -96,6 +96,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-12 | **id-alamat** | npm package parser alamat Indonesia: urai alamat bebas-teks jadi jalan/RT-RW/kelurahan/kecamatan/kota/provinsi/kode pos, format label pengiriman, validasi kecocokan kode pos 38 provinsi (29432 itu Riau sekaligus Kepri), zero dependency + CLI. | [Repo](https://github.com/junanda24/daily-id-alamat) |
 | 2026-12-13 | **LOMBA 17AN! — Pesta Rakyat RT** | Game turnamen 17-an: pilih warga jagoanmu, lalu tanding lawan 3 warga lain di makan kerupuk (timing gigitan), balap karung (KIRI-KANAN bergantian, oleng kalau salah sisi), dan panjat pinang licin (tahan-lepas jaga cengkeraman, angin, hadiah kecil) — poin digabung jadi gelar + hadiah panitia, dari Es Teh + Kerupuk sampai Sepeda. | [Repo](https://github.com/junanda24/daily-lomba-17an) |
 | 2026-12-14 | **CEK PINJOL! — Cek Dulu, Baru Pinjam** | Cek tawaran pinjaman online sebelum terlanjur: pencarian 94 pinjol berizin OJK (nama layanan + PT), detektor 10 red-flag pinjol ilegal, dan simulator jebakan bunga+denda sesuai batas sah SEOJK 19/2025 (plafon 100% pokok) plus panduan lapor OJK 157. | [Repo](https://github.com/junanda24/daily-cek-pinjol) |
+| 2026-12-15 | **besok** | npm package parser waktu bahasa manusia Indonesia: "besok pagi jam 9", "jam setengah sembilan" (08.30), "senin depan", "tiga hari lagi" jadi Date — plus ekstrak dari kalimat bebas, format relatif, dan konversi WIB/WITA/WIT. | [Repo](https://github.com/junanda24/daily-besok) |
 
 ## Semua repo publik
 
