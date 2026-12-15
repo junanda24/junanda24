@@ -97,6 +97,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-13 | **LOMBA 17AN! — Pesta Rakyat RT** | Game turnamen 17-an: pilih warga jagoanmu, lalu tanding lawan 3 warga lain di makan kerupuk (timing gigitan), balap karung (KIRI-KANAN bergantian, oleng kalau salah sisi), dan panjat pinang licin (tahan-lepas jaga cengkeraman, angin, hadiah kecil) — poin digabung jadi gelar + hadiah panitia, dari Es Teh + Kerupuk sampai Sepeda. | [Repo](https://github.com/junanda24/daily-lomba-17an) |
 | 2026-12-14 | **CEK PINJOL! — Cek Dulu, Baru Pinjam** | Cek tawaran pinjaman online sebelum terlanjur: pencarian 94 pinjol berizin OJK (nama layanan + PT), detektor 10 red-flag pinjol ilegal, dan simulator jebakan bunga+denda sesuai batas sah SEOJK 19/2025 (plafon 100% pokok) plus panduan lapor OJK 157. | [Repo](https://github.com/junanda24/daily-cek-pinjol) |
 | 2026-12-15 | **besok** | npm package parser waktu bahasa manusia Indonesia: "besok pagi jam 9", "jam setengah sembilan" (08.30), "senin depan", "tiga hari lagi" jadi Date — plus ekstrak dari kalimat bebas, format relatif, dan konversi WIB/WITA/WIT. | [Repo](https://github.com/junanda24/daily-besok) |
+| 2026-12-16 | **FERI! — Nakhoda Kepri** | Game 7 hari jadi nakhoda feri dari Batam: 6 rute asli BP Batam (Tg. Uban Rp63.500 s.d. Tarempa Rp494.000), cuaca + kabar pelabuhan, kemudikan feri hindari pompong/karang/kargo, sandar mulus, upgrade kapal, kejar gelar Raja Selat Riau. | [Repo](https://github.com/junanda24/daily-feri) |
 
 ## Semua repo publik
 
