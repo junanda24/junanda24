@@ -100,6 +100,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-16 | **FERI! — Nakhoda Kepri** | Game 7 hari jadi nakhoda feri dari Batam: 6 rute asli BP Batam (Tg. Uban Rp63.500 s.d. Tarempa Rp494.000), cuaca + kabar pelabuhan, kemudikan feri hindari pompong/karang/kargo, sandar mulus, upgrade kapal, kejar gelar Raja Selat Riau. | [Repo](https://github.com/junanda24/daily-feri) |
 | 2026-12-17 | **TOKEN! — Detektif Listrik Rumah** | Audit listrik rumah: inventaris peralatan, ranking biang boros, token prabayar jadi kWh + hari bertahan + tanggal habis, cek MCB rawan jepret, simulasi hemat — tarif PLN Triwulan IV 2026. | [Repo](https://github.com/junanda24/daily-token) |
 | 2026-12-18 | **id-paket** | npm package mesin paket Indonesia: deteksi kurir dari nomor resi (JNE/J&T/SiCepat/SPX/AnterAja/Lion/ID Express/Pos) dengan skor keyakinan, ekstrak resi dari teks chat, berat volumetrik & tagih per kurir (toleransi 0,3 kg), plus saran hemat dimensi supaya tidak nombok ongkir — lengkap dengan CLI. | [Repo](https://github.com/junanda24/daily-id-paket) |
+| 2026-12-19 | **daily_kerja** | Dart package mesin hak pekerja Indonesia: pesangon UU 27/2026 (pengali 0,5x sudah dihapus, pensiun 2x) lengkap dengan selisih vs aturan lama PP 35/2021, THR, lembur, iuran BPJS, kompensasi PKWT, dan pajak pesangon. | [Repo](https://github.com/junanda24/daily-kerja) |
 
 ## Semua repo publik
 
