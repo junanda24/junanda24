@@ -102,6 +102,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-18 | **id-paket** | npm package mesin paket Indonesia: deteksi kurir dari nomor resi (JNE/J&T/SiCepat/SPX/AnterAja/Lion/ID Express/Pos) dengan skor keyakinan, ekstrak resi dari teks chat, berat volumetrik & tagih per kurir (toleransi 0,3 kg), plus saran hemat dimensi supaya tidak nombok ongkir — lengkap dengan CLI. | [Repo](https://github.com/junanda24/daily-id-paket) |
 | 2026-12-19 | **daily_kerja** | Dart package mesin hak pekerja Indonesia: pesangon UU 27/2026 (pengali 0,5x sudah dihapus, pensiun 2x) lengkap dengan selisih vs aturan lama PP 35/2021, THR, lembur, iuran BPJS, kompensasi PKWT, dan pajak pesangon. | [Repo](https://github.com/junanda24/daily-kerja) |
 | 2026-12-20 | **RONDA! — Jaga Kampung** | Game tower defense satu malam di kampung: pasang Warga Senter, Kentongan, Anjing Kampung, dan Mercon pakai kas RT untuk menghentikan maling jemuran, maling motor, tuyul (cuma kena kentongan/anjing), begal, dan Bos Maling di 10 gelombang sampai fajar. | [Repo](https://github.com/junanda24/daily-ronda) |
+| 2026-12-21 | **ANTRI HAJI! — Daftar Hari Ini, Berangkat Umur Berapa?** | Simulator antrean haji setelah reformasi kuota 2026 (masa tunggu seragam ±26 tahun): umur & tahun berangkat, untung-rugi provinsi, banding reguler/khusus/furoda, rencana sekeluarga, dan mesin tabungan setoran awal Rp25 juta. | [Repo](https://github.com/junanda24/daily-antri-haji) |
 
 ## Semua repo publik
 
