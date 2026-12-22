@@ -104,6 +104,7 @@ Project kecil yang dibangun tiap pagi: web app, game, package, CLI, dan lainnya.
 | 2026-12-20 | **RONDA! — Jaga Kampung** | Game tower defense satu malam di kampung: pasang Warga Senter, Kentongan, Anjing Kampung, dan Mercon pakai kas RT untuk menghentikan maling jemuran, maling motor, tuyul (cuma kena kentongan/anjing), begal, dan Bos Maling di 10 gelombang sampai fajar. | [Repo](https://github.com/junanda24/daily-ronda) |
 | 2026-12-21 | **ANTRI HAJI! — Daftar Hari Ini, Berangkat Umur Berapa?** | Simulator antrean haji setelah reformasi kuota 2026 (masa tunggu seragam ±26 tahun): umur & tahun berangkat, untung-rugi provinsi, banding reguler/khusus/furoda, rencana sekeluarga, dan mesin tabungan setoran awal Rp25 juta. | [Repo](https://github.com/junanda24/daily-antri-haji) |
 | 2026-12-22 | **id-gelar** | Mesin nama & gelar Indonesia (npm): parse Prof./Dr./dr./H./S.T./M.T., validasi urutan gelar, format sertifikat/undangan/sapaan, dedupe ejaan lama (Soekarno=Sukarno), CLI batch. | [Repo](https://github.com/junanda24/daily-id-gelar) |
+| 2026-12-23 | **PAYUNG! — Ojek Payung Stasiun** | Game arcade-manajemen: antar penumpang stasiun tetap kering di bawah payungmu melawan angin, genangan, dan cipratan motor — 7 hari musim hujan kejar Rp600rb buat betulkan atap bocor. | [Repo](https://github.com/junanda24/daily-payung) |
 
 ## Semua repo publik
 
